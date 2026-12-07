@@ -1,6 +1,7 @@
 # AAI-501 Group 3 Final Project
 
-## Bike Share Demand Prediction, Rider Segmentation, and Maintenance Planning
+## Low-Impact Maintenance Windows: Triangulating Bike-Share Demand with Forecasting, Regression and Clustering
+
 
 This project was completed for the AAI-501 course in the Applied Artificial Intelligence Program at the University of San Diego.
 
@@ -95,6 +96,8 @@ These are general recommendations. An actual maintenance plan should also consid
 The notebooks, code, and graphs can be viewed directly in this GitHub repository.
 
 To run a notebook, download it and open it in Jupyter Notebook or Google Colab. The `hour.csv` dataset may also need to be uploaded or its file path updated before running the code.
+
+UCB Bike Sharing dataset: https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset
 
 ## Limitations
 
